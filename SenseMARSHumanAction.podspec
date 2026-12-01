@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'SenseMARSHumanAction'
-  s.version = '9.7.1'
+  s.version = '9.7.1.1'
   s.summary = 'SenseMARS Human Action SDK for iOS.'
   s.homepage = 'https://github.com/SoftSugar-Inc/SenseMARSHumanAction-CocoaPods'
   s.author = 'SoftSugar'
