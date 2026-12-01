@@ -9,6 +9,6 @@ pod 'SenseMARSHumanAction', '9.7.1'
 #import <SenseMARSHumanAction/st_mobile_human_action.h>
 ```
 
-| iOS | 真机 | 模拟器 |
+| main 分支 iOS 部署目标 | 真机 | 模拟器 |
 | --- | --- | --- |
-| 12.0+ | arm64 | x86_64 |
+| 9.0+ | arm64 | x86_64 |
